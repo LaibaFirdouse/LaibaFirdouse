@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Laiba
 
-<!--
-**LaibaFirdouse/LaibaFirdouse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer focused on building performant, scalable, and intuitive web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Expertise
+
+* Building responsive and dynamic UIs with React and JavaScript
+* Designing clean, maintainable, and reusable component architectures
+* Working with APIs, data handling, and state management
+* Optimizing performance and improving user experience
+
+---
+
+## 🚀 What I Build
+
+* Feature-rich frontend applications with real-world use cases
+* Interfaces with advanced patterns like pagination, filtering, and caching
+* Clean and structured codebases that scale
+
+---
+
+## ⚙️ Tech Stack
+
+* **Frontend:** HTML, CSS, JavaScript, React
+* **Tools:** Git, GitHub, VS Code,Figma
+* **Other:** REST APIs, Responsive Design
+
+---
+
+## 📌 Current Focus
+
+* Deepening JavaScript and React fundamentals
+* Building complex frontend systems with better performance and UX
+
+---
+
+## 📫 Connect
+
+* LinkedIn: https://www.linkedin.com/in/laiba-firdouse
+* Portfolio: https://portfolio-inky-nine-36.vercel.app
